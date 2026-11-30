@@ -1,0 +1,17 @@
+[server]
+headless = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#0f766e"
+backgroundColor = "#fbfbf9"
+secondaryBackgroundColor = "#f1f4f3"
+textColor = "#0b0b0b"

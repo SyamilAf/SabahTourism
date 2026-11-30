@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44">
+  <circle cx="22" cy="22" r="20" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="29" cy="14" r="4.5" fill="#f6c453"/>
+  <path d="M5 32 L13 22 L16 25 L20 17 L22 20 L24 15 L26 19 L29 21 L39 32 Z" fill="#ffffff"/>
+  <path d="M5 35 Q10 32 15 35 T25 35 T35 35 T39 35" stroke="#7fe3cf" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="52" y="21" font-family="Segoe UI, Source Sans Pro, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Sabah Tourism</text>
+  <text x="53" y="37" font-family="Segoe UI, Source Sans Pro, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#a7e6da">ANALYTICS</text>
+</svg>
